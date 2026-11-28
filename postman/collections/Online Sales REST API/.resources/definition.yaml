@@ -1,0 +1,7 @@
+$kind: collection
+variables:
+  base_url: ""
+  customer_token: ""
+  "order_id ": ""
+  order_id: ""
+  admin_token: ""
