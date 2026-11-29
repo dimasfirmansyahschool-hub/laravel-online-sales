@@ -1,5 +1,5 @@
 $kind: http-request
-url: http://127.0.0.1:8000/api/v1/checkout
+url: https://laravel-online-sales-liard.vercel.app/api/v1/checkout
 method: POST
 headers:
   Accept: application/json
@@ -17,9 +17,9 @@ body:
 
     \  \"items\": [ \r
 
-    \    {\"product_id\": 1, \"quantity\": 2}, \r
+    \    {\"product_id\": 1, \"quantity\": 3}, \r
 
-    \    {\"product_id\": 2, \"quantity\": 1} \r
+    \    {\"product_id\": 2, \"quantity\": 2} \r
 
     \  ] \r
 
@@ -27,12 +27,12 @@ body:
 auth:
   type: bearer
   credentials:
-    token: 4|kAFkonTOF6DkmMX8tAapeIcZiAxVrVOmDocjbGz510df39c6
+    token: 4|dqY2qdW5thyHOhVPRxS10dbbutYYX5oVVxbYNIa197353fa5
 scripts:
   - type: afterResponse
     code: "const json = pm.response.json();\r
 
-      pm.collectionVariables.set('order_id', json.data.id);"
+      pm.collectionVariables.set('customer_token', json.access_token);"
     language: text/javascript
   - type: beforeRequest
     code: "pm.request.headers.upsert({ key: 'Accept', value: 'application/json' });"

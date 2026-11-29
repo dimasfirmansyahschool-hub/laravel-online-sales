@@ -1,4 +1,4 @@
 $kind: http-request
-url: ""
+url: https://laravel-online-sales-liard.vercel.app/api/v1/products
 method: GET
 order: 12000

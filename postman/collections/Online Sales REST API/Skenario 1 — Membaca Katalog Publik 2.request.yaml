@@ -1,4 +1,10 @@
 $kind: http-request
-url: ""
+url: https://laravel-online-sales-liard.vercel.app/api/v1/products?q=mouse&min_price=50000&max_price=500000&ready=1&sort=price_asc
 method: GET
+queryParams:
+  q: mouse
+  min_price: "50000"
+  max_price: "500000"
+  ready: "1"
+  sort: price_asc
 order: 2000
